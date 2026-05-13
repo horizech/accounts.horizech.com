@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkhws_core=self.webpackChunkhws_core||[]).push([[300],{16300:(t,e,s)=>{s.r(e),s.d(e,{default:()=>c});class n{static instance;contexts={};constructor(){}static getInstance(){return n.instance||(n.instance=new n),n.instance}setContext(t,e){this.contexts[t]=e}getContext(t){return this.contexts[t]}getAllContexts(){return{...this.contexts}}}const c=n}}]);

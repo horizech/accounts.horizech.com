@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkhws_core=self.webpackChunkhws_core||[]).push([[464],{75005:(a,s,e)=>{e.d(s,{A:()=>n});var t=e(74848),c=e(2943);const n=a=>function(s){const e=(0,c.useLocation)(),n=(0,c.useParams)(),r=(0,c.useNavigate)();return(0,t.jsx)(a,{...s,location:e,params:n,navigate:r})}},98464:(a,s,e)=>{e.r(s),e.d(s,{default:()=>t.A});var t=e(75005)}}]);
